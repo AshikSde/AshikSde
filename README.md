@@ -104,21 +104,7 @@ I enjoy turning business requirements into clean, scalable and maintainable soft
 
 **Git • GitHub • Docker • VS Code • Postman • CI/CD • API Testing**
 
----
 
-
-**Tech Stack**
-
-`Python` `Django` `Django REST Framework` `PostgreSQL`
-
----
-
-
-**Tech Stack**
-
-`React` `JavaScript` `Tailwind CSS` `Django` `Django REST Framework`
-
----
 
 
 
@@ -131,21 +117,7 @@ I enjoy turning business requirements into clean, scalable and maintainable soft
 
 ---
 
-# 🔥 GitHub Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AshikSde&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AshikSde/AshikSde/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
 
 # 📊 Contribution Activity
 
@@ -155,36 +127,10 @@ I enjoy turning business requirements into clean, scalable and maintainable soft
 
 ---
 
-# 🎯 Currently Learning
 
-```text
-🐳 Docker
-   │
-   ▼
-⚙️ CI/CD
-   │
-   ▼
-🚀 FastAPI
-   │
-   ▼
-🐘 PostgreSQL
-   │
-   ▼
-☁️ Cloud Technologies
-   │
-   ▼
-🏗️ Advanced Backend Architecture
-```
 
 ---
 
-# 💡 Developer Philosophy
-
-<p align="center">
-
-### `"First make it work. Then make it better."`
-
-</p>
 
 I believe good software should be:
 
@@ -206,21 +152,7 @@ I believe good software should be:
 
 </p>
 
----
 
-# ⚡ Fun Fact
-
-```python
-while True:
-
-    code()
-    debug()
-    learn()
-    improve()
-
-    if coffee:
-        continue
-```
 
 ---
 
