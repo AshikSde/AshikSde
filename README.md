@@ -107,14 +107,6 @@ I enjoy turning business requirements into clean, scalable and maintainable soft
 
 
 
-
-# 📈 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshikSde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikSde&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
 ---
 
 
@@ -129,14 +121,6 @@ I enjoy turning business requirements into clean, scalable and maintainable soft
 
 
 
----
-
-
-I believe good software should be:
-
-**Simple • Scalable • Maintainable • Secure • Testable**
-
----
 
 # 📫 Connect With Me
 
@@ -147,7 +131,7 @@ I believe good software should be:
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2](https://www.linkedin.com/in/ashik-rahman-j/)?style=for-the-badge&logo=linkedin" />
 </a>
 
 </p>
