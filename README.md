@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **AshikSde/AshikSde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -44,42 +43,7 @@ I'm a **Software Developer with around 3 years of experience** building web appl
 I enjoy turning business requirements into clean, scalable and maintainable software.
 
 ```python
-class Developer:
 
-    name = "Ashik Rahman J"
-    role = "Python Full Stack Developer"
-
-    backend = [
-        "Python",
-        "Django",
-        "Django REST Framework",
-        "FastAPI"
-    ]
-
-    frontend = [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Tailwind CSS"
-    ]
-
-    databases = [
-        "MySQL",
-        "PostgreSQL",
-        "SQLite",
-        "Redis"
-    ]
-
-    currently_learning = [
-        "Docker",
-        "CI/CD",
-        "Cloud Technologies",
-        "Advanced Backend Architecture"
-    ]
-
-    mindset = "Build → Learn → Improve → Repeat 🚀"
-```
 
 ---
 
@@ -140,60 +104,6 @@ class Developer:
 
 ---
 
-# 🚀 Featured Projects
-
-## 🏥 Medical Management System
-
-A healthcare management application designed to simplify the management of patients, doctors and appointments.
-
-### ✨ Key Features
-
-* 👨‍⚕️ Doctor management
-* 🧑‍⚕️ Patient management
-* 📅 Appointment management
-* 🔐 Role-based access control
-* 🔌 REST API integration
-* 🗄️ Database query optimization
-* 🔒 Authentication & authorization
-
-**Tech Stack**
-
-`Python` `Django` `Django REST Framework` `PostgreSQL` `REST API`
-
----
-
-## 🚚 Logistics & Supply Chain Management
-
-Backend services designed for managing **orders and shipment tracking** within a logistics workflow.
-
-### ✨ Key Features
-
-* 📦 Order management
-* 🚛 Shipment tracking
-* 🔌 REST API development
-* 🗄️ Database operations
-* ⚙️ Business logic implementation
-* 🔄 API-based service communication
-
-**Tech Stack**
-
-`Python` `Django` `Django REST Framework` `MySQL` `REST API`
-
----
-
-## 📊 Multi-Tenant Customer Data Platform
-
-A backend platform focused on **customer data ingestion, segmentation and integrations** using Django REST Framework.
-
-### ✨ Key Features
-
-* 🏢 Multi-tenant architecture
-* 📥 Customer data ingestion
-* 📊 Customer segmentation
-* 🔌 REST API development
-* 🔗 Third-party integrations
-* 🗄️ Database optimization
-* ⚙️ Backend business logic
 
 **Tech Stack**
 
@@ -201,18 +111,6 @@ A backend platform focused on **customer data ingestion, segmentation and integr
 
 ---
 
-## 📸 Photography Studio Website
-
-A modern photography studio website with a **React frontend** and **Django REST backend**.
-
-### ✨ Key Features
-
-* 📷 Photography portfolio
-* 🎨 Responsive UI
-* ⚛️ React components
-* 🔌 REST API integration
-* 🖼️ Image-focused frontend
-* 📱 Responsive design
 
 **Tech Stack**
 
@@ -220,63 +118,7 @@ A modern photography studio website with a **React frontend** and **Django REST 
 
 ---
 
-# 🧠 What I Work With
 
-```text
-                    ┌─────────────────────┐
-                    │   Web Applications  │
-                    └──────────┬──────────┘
-                               │
-             ┌─────────────────┴─────────────────┐
-             │                                   │
-      ┌──────▼──────┐                     ┌──────▼──────┐
-      │   Frontend  │                     │   Backend   │
-      │             │                     │             │
-      │ React       │                     │ Python      │
-      │ JavaScript  │                     │ Django      │
-      │ HTML/CSS    │                     │ DRF         │
-      │ Tailwind    │                     │ FastAPI     │
-      └─────────────┘                     └──────┬──────┘
-                                                 │
-                                      ┌──────────▼──────────┐
-                                      │      Database       │
-                                      │                     │
-                                      │ MySQL               │
-                                      │ PostgreSQL          │
-                                      │ SQLite              │
-                                      │ Redis               │
-                                      └─────────────────────┘
-```
-
----
-
-# 🔐 API & Authentication
-
-```text
-Client
-  │
-  ▼
-┌─────────────────────┐
-│     REST API        │
-├─────────────────────┤
-│ Django REST         │
-│ FastAPI             │
-└──────────┬──────────┘
-           │
-     ┌─────┴─────┐
-     │           │
-     ▼           ▼
-   JWT         OAuth2
-     │           │
-     └─────┬─────┘
-           ▼
-     Authentication
-           │
-           ▼
-       Database
-```
-
----
 
 # 📈 GitHub Statistics
 
