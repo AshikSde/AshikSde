@@ -131,7 +131,7 @@ I enjoy turning business requirements into clean, scalable and maintainable soft
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2](https://www.linkedin.com/in/ashik-rahman-j/)?style=for-the-badge&logo=linkedin" />
+<img src="(https://www.linkedin.com/in/ashik-rahman-j/)?style=for-the-badge&logo=linkedin" />
 </a>
 
 </p>
