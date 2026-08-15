@@ -41,11 +41,13 @@ Here are some ideas to get you started:
 I'm a **Software Developer with around 3 years of experience** building web applications and backend services using **Python, Django, Django REST Framework, React, and SQL**.
 
 I enjoy turning business requirements into clean, scalable and maintainable software.
+<h3 align="center">💻 Software Engineer Mode</h3>
 
-```python
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=700&lines=%24+python+manage.py+runserver;%24+git+commit+-m+%22Build+something+great%22;%24+docker+compose+up;%24+pytest+tests%2F;%24+git+push+origin+main;%24+System+ready...+%E2%9C%93" />
+</p>
 
 
----
 
 # 🧑‍💻 About Me
 
